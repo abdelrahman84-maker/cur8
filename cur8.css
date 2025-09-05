@@ -1,0 +1,83 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: 0;
+}
+body{
+    height: 100vh;
+    background-color: black;
+    font-family:'Times New Roman', Times, serif;
+}
+.all{
+    background-color: rgb(0, 0, 0);
+    height: 100%;
+}
+.home-menu{
+    background-color: rgb(0, 0, 0);
+}
+.soora{
+    height:110px;
+    display: inline;
+    margin-left: 10px;
+    margin-top: -2px;
+    
+}
+
+.content-menu{
+display: flex;
+justify-content: space-between;
+max-height: 70%;
+
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+UL{
+    color: white;
+    display: flex;
+    list-style: none;
+    
+}
+li{
+    margin: 40px;
+    color: white;
+}
+.main-page{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: larger;
+     font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-left: 20px;
+}
+.eg{
+    font-size: larger;
+}
+.btn-order{
+    border: none;
+    border-radius: 50px;
+    padding: 10px;
+    margin-top: 20px;
+    font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+.social{
+    font-size: larger;
+    margin-right: 10px;
+}
+.btn-order:hover {
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    border:10px;
+    border-color: white;
+}
